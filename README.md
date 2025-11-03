@@ -1,1 +1,1 @@
-# simple-inventory-management
+https://pocket-stock-aid.lovable.app/packages
